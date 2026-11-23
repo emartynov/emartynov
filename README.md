@@ -20,14 +20,14 @@ Android & Kotlin Multiplatform developer at [Bijdorp Studio](https://bijdorpstud
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#156](https://github.com/InsertKoinIO/koin-compiler-plugin/issues/156) in [InsertKoinIO/koin-compiler-plugin](https://github.com/InsertKoinIO/koin-compiler-plugin)
-2. ❗ Opened issue [#155](https://github.com/InsertKoinIO/koin-compiler-plugin/issues/155) in [InsertKoinIO/koin-compiler-plugin](https://github.com/InsertKoinIO/koin-compiler-plugin)
-3. ❗ Opened issue [#148](https://github.com/InsertKoinIO/koin-compiler-plugin/issues/148) in [InsertKoinIO/koin-compiler-plugin](https://github.com/InsertKoinIO/koin-compiler-plugin)
-4. 🔒 Closed issue [#224](https://github.com/BijdorpStudio/kiban/issues/224) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
-5. 🔒 Closed issue [#220](https://github.com/BijdorpStudio/kiban/issues/220) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
-6. 🔒 Closed issue [#223](https://github.com/BijdorpStudio/kiban/issues/223) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
-7. 🔒 Closed issue [#221](https://github.com/BijdorpStudio/kiban/issues/221) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
-8. 🔒 Closed issue [#219](https://github.com/BijdorpStudio/kiban/issues/219) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
+1. ❌ Closed PR [#4](https://github.com/pahill/deep-dive-into-kmp/pull/4) in [pahill/deep-dive-into-kmp](https://github.com/pahill/deep-dive-into-kmp)
+2. ❌ Closed PR [#2](https://github.com/pahill/deep-dive-into-kmp/pull/2) in [pahill/deep-dive-into-kmp](https://github.com/pahill/deep-dive-into-kmp)
+3. ❌ Closed PR [#896](https://github.com/style-dictionary/style-dictionary/pull/896) in [style-dictionary/style-dictionary](https://github.com/style-dictionary/style-dictionary)
+4. ❌ Closed PR [#4](https://github.com/noloman/WorldHeritages/pull/4) in [noloman/WorldHeritages](https://github.com/noloman/WorldHeritages)
+5. ❌ Closed PR [#1](https://github.com/alexcohn/tess-two/pull/1) in [alexcohn/tess-two](https://github.com/alexcohn/tess-two)
+6. ❌ Closed PR [#47](https://github.com/android/gradle-recipes/pull/47) in [android/gradle-recipes](https://github.com/android/gradle-recipes)
+7. ❌ Closed PR [#3](https://github.com/xebia-functional/kotlinconf24-workshop-exercises/pull/3) in [xebia-functional/kotlinconf24-workshop-exercises](https://github.com/xebia-functional/kotlinconf24-workshop-exercises)
+8. ❗ Opened issue [#156](https://github.com/InsertKoinIO/koin-compiler-plugin/issues/156) in [InsertKoinIO/koin-compiler-plugin](https://github.com/InsertKoinIO/koin-compiler-plugin)
 <!--END_SECTION:activity-->
 
 <sub>Sections above update themselves daily via GitHub Actions — the pattern from
