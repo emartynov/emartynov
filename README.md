@@ -20,14 +20,14 @@ Android & Kotlin Multiplatform developer at [Bijdorp Studio](https://bijdorpstud
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#4](https://github.com/pahill/deep-dive-into-kmp/pull/4) in [pahill/deep-dive-into-kmp](https://github.com/pahill/deep-dive-into-kmp)
-2. ❌ Closed PR [#2](https://github.com/pahill/deep-dive-into-kmp/pull/2) in [pahill/deep-dive-into-kmp](https://github.com/pahill/deep-dive-into-kmp)
-3. ❌ Closed PR [#896](https://github.com/style-dictionary/style-dictionary/pull/896) in [style-dictionary/style-dictionary](https://github.com/style-dictionary/style-dictionary)
-4. ❌ Closed PR [#4](https://github.com/noloman/WorldHeritages/pull/4) in [noloman/WorldHeritages](https://github.com/noloman/WorldHeritages)
-5. ❌ Closed PR [#1](https://github.com/alexcohn/tess-two/pull/1) in [alexcohn/tess-two](https://github.com/alexcohn/tess-two)
-6. ❌ Closed PR [#47](https://github.com/android/gradle-recipes/pull/47) in [android/gradle-recipes](https://github.com/android/gradle-recipes)
-7. ❌ Closed PR [#3](https://github.com/xebia-functional/kotlinconf24-workshop-exercises/pull/3) in [xebia-functional/kotlinconf24-workshop-exercises](https://github.com/xebia-functional/kotlinconf24-workshop-exercises)
-8. ❗ Opened issue [#156](https://github.com/InsertKoinIO/koin-compiler-plugin/issues/156) in [InsertKoinIO/koin-compiler-plugin](https://github.com/InsertKoinIO/koin-compiler-plugin)
+1. 🗣 Commented on [#148](https://github.com/InsertKoinIO/koin-compiler-plugin/issues/148#issuecomment-7516539167) in [InsertKoinIO/koin-compiler-plugin](https://github.com/InsertKoinIO/koin-compiler-plugin)
+2. ❌ Closed PR [#4](https://github.com/pahill/deep-dive-into-kmp/pull/4) in [pahill/deep-dive-into-kmp](https://github.com/pahill/deep-dive-into-kmp)
+3. ❌ Closed PR [#2](https://github.com/pahill/deep-dive-into-kmp/pull/2) in [pahill/deep-dive-into-kmp](https://github.com/pahill/deep-dive-into-kmp)
+4. ❌ Closed PR [#896](https://github.com/style-dictionary/style-dictionary/pull/896) in [style-dictionary/style-dictionary](https://github.com/style-dictionary/style-dictionary)
+5. ❌ Closed PR [#4](https://github.com/noloman/WorldHeritages/pull/4) in [noloman/WorldHeritages](https://github.com/noloman/WorldHeritages)
+6. ❌ Closed PR [#1](https://github.com/alexcohn/tess-two/pull/1) in [alexcohn/tess-two](https://github.com/alexcohn/tess-two)
+7. ❌ Closed PR [#47](https://github.com/android/gradle-recipes/pull/47) in [android/gradle-recipes](https://github.com/android/gradle-recipes)
+8. ❌ Closed PR [#3](https://github.com/xebia-functional/kotlinconf24-workshop-exercises/pull/3) in [xebia-functional/kotlinconf24-workshop-exercises](https://github.com/xebia-functional/kotlinconf24-workshop-exercises)
 <!--END_SECTION:activity-->
 
 <sub>Sections above update themselves daily via GitHub Actions — the pattern from
