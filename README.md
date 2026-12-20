@@ -20,14 +20,14 @@ Android & Kotlin Multiplatform developer at [Bijdorp Studio](https://bijdorpstud
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#980](https://github.com/GitLiveApp/firebase-kotlin-sdk/issues/980) in [GitLiveApp/firebase-kotlin-sdk](https://github.com/GitLiveApp/firebase-kotlin-sdk)
-2. 🗣 Commented on [#148](https://github.com/InsertKoinIO/koin-compiler-plugin/issues/148#issuecomment-7516539167) in [InsertKoinIO/koin-compiler-plugin](https://github.com/InsertKoinIO/koin-compiler-plugin)
-3. ❌ Closed PR [#4](https://github.com/pahill/deep-dive-into-kmp/pull/4) in [pahill/deep-dive-into-kmp](https://github.com/pahill/deep-dive-into-kmp)
-4. ❌ Closed PR [#2](https://github.com/pahill/deep-dive-into-kmp/pull/2) in [pahill/deep-dive-into-kmp](https://github.com/pahill/deep-dive-into-kmp)
-5. ❌ Closed PR [#896](https://github.com/style-dictionary/style-dictionary/pull/896) in [style-dictionary/style-dictionary](https://github.com/style-dictionary/style-dictionary)
-6. ❌ Closed PR [#4](https://github.com/noloman/WorldHeritages/pull/4) in [noloman/WorldHeritages](https://github.com/noloman/WorldHeritages)
-7. ❌ Closed PR [#1](https://github.com/alexcohn/tess-two/pull/1) in [alexcohn/tess-two](https://github.com/alexcohn/tess-two)
-8. ❌ Closed PR [#47](https://github.com/android/gradle-recipes/pull/47) in [android/gradle-recipes](https://github.com/android/gradle-recipes)
+1. ❗ Opened issue [#166](https://github.com/InsertKoinIO/koin-compiler-plugin/issues/166) in [InsertKoinIO/koin-compiler-plugin](https://github.com/InsertKoinIO/koin-compiler-plugin)
+2. ❗ Opened issue [#980](https://github.com/GitLiveApp/firebase-kotlin-sdk/issues/980) in [GitLiveApp/firebase-kotlin-sdk](https://github.com/GitLiveApp/firebase-kotlin-sdk)
+3. 🗣 Commented on [#148](https://github.com/InsertKoinIO/koin-compiler-plugin/issues/148#issuecomment-7516539167) in [InsertKoinIO/koin-compiler-plugin](https://github.com/InsertKoinIO/koin-compiler-plugin)
+4. ❌ Closed PR [#4](https://github.com/pahill/deep-dive-into-kmp/pull/4) in [pahill/deep-dive-into-kmp](https://github.com/pahill/deep-dive-into-kmp)
+5. ❌ Closed PR [#2](https://github.com/pahill/deep-dive-into-kmp/pull/2) in [pahill/deep-dive-into-kmp](https://github.com/pahill/deep-dive-into-kmp)
+6. ❌ Closed PR [#896](https://github.com/style-dictionary/style-dictionary/pull/896) in [style-dictionary/style-dictionary](https://github.com/style-dictionary/style-dictionary)
+7. ❌ Closed PR [#4](https://github.com/noloman/WorldHeritages/pull/4) in [noloman/WorldHeritages](https://github.com/noloman/WorldHeritages)
+8. ❌ Closed PR [#1](https://github.com/alexcohn/tess-two/pull/1) in [alexcohn/tess-two](https://github.com/alexcohn/tess-two)
 <!--END_SECTION:activity-->
 
 <sub>Sections above update themselves daily via GitHub Actions — the pattern from
