@@ -20,10 +20,10 @@ Android & Kotlin Multiplatform developer at [Bijdorp Studio](https://bijdorpstud
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#166](https://github.com/InsertKoinIO/koin-compiler-plugin/issues/166) in [InsertKoinIO/koin-compiler-plugin](https://github.com/InsertKoinIO/koin-compiler-plugin)
-2. ❗ Opened issue [#980](https://github.com/GitLiveApp/firebase-kotlin-sdk/issues/980) in [GitLiveApp/firebase-kotlin-sdk](https://github.com/GitLiveApp/firebase-kotlin-sdk)
-3. ❌ Closed PR [#4](https://github.com/pahill/deep-dive-into-kmp/pull/4) in [pahill/deep-dive-into-kmp](https://github.com/pahill/deep-dive-into-kmp)
-4. ❌ Closed PR [#2](https://github.com/pahill/deep-dive-into-kmp/pull/2) in [pahill/deep-dive-into-kmp](https://github.com/pahill/deep-dive-into-kmp)
+1. ❗ Opened issue [#983](https://github.com/GitLiveApp/firebase-kotlin-sdk/issues/983) in [GitLiveApp/firebase-kotlin-sdk](https://github.com/GitLiveApp/firebase-kotlin-sdk)
+2. 🗣 Commented on [#980](https://github.com/GitLiveApp/firebase-kotlin-sdk/issues/980#issuecomment-7957376455) in [GitLiveApp/firebase-kotlin-sdk](https://github.com/GitLiveApp/firebase-kotlin-sdk)
+3. ❗ Opened issue [#166](https://github.com/InsertKoinIO/koin-compiler-plugin/issues/166) in [InsertKoinIO/koin-compiler-plugin](https://github.com/InsertKoinIO/koin-compiler-plugin)
+4. ❗ Opened issue [#980](https://github.com/GitLiveApp/firebase-kotlin-sdk/issues/980) in [GitLiveApp/firebase-kotlin-sdk](https://github.com/GitLiveApp/firebase-kotlin-sdk)
 5. ❌ Closed PR [#896](https://github.com/style-dictionary/style-dictionary/pull/896) in [style-dictionary/style-dictionary](https://github.com/style-dictionary/style-dictionary)
 6. ❌ Closed PR [#4](https://github.com/noloman/WorldHeritages/pull/4) in [noloman/WorldHeritages](https://github.com/noloman/WorldHeritages)
 7. ❌ Closed PR [#1](https://github.com/alexcohn/tess-two/pull/1) in [alexcohn/tess-two](https://github.com/alexcohn/tess-two)
