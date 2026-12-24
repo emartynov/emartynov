@@ -20,14 +20,14 @@ Android & Kotlin Multiplatform developer at [Bijdorp Studio](https://bijdorpstud
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#983](https://github.com/GitLiveApp/firebase-kotlin-sdk/issues/983) in [GitLiveApp/firebase-kotlin-sdk](https://github.com/GitLiveApp/firebase-kotlin-sdk)
-2. 🗣 Commented on [#980](https://github.com/GitLiveApp/firebase-kotlin-sdk/issues/980#issuecomment-7957376455) in [GitLiveApp/firebase-kotlin-sdk](https://github.com/GitLiveApp/firebase-kotlin-sdk)
-3. ❗ Opened issue [#166](https://github.com/InsertKoinIO/koin-compiler-plugin/issues/166) in [InsertKoinIO/koin-compiler-plugin](https://github.com/InsertKoinIO/koin-compiler-plugin)
-4. ❗ Opened issue [#980](https://github.com/GitLiveApp/firebase-kotlin-sdk/issues/980) in [GitLiveApp/firebase-kotlin-sdk](https://github.com/GitLiveApp/firebase-kotlin-sdk)
-5. ❌ Closed PR [#896](https://github.com/style-dictionary/style-dictionary/pull/896) in [style-dictionary/style-dictionary](https://github.com/style-dictionary/style-dictionary)
-6. ❌ Closed PR [#4](https://github.com/noloman/WorldHeritages/pull/4) in [noloman/WorldHeritages](https://github.com/noloman/WorldHeritages)
-7. ❌ Closed PR [#1](https://github.com/alexcohn/tess-two/pull/1) in [alexcohn/tess-two](https://github.com/alexcohn/tess-two)
-8. ❌ Closed PR [#47](https://github.com/android/gradle-recipes/pull/47) in [android/gradle-recipes](https://github.com/android/gradle-recipes)
+1. 💪 Opened PR [#272](https://github.com/BijdorpStudio/kiban/pull/272) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
+2. ℹ️ Labeled issue [#271](https://github.com/BijdorpStudio/kiban/issues/271) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
+3. ❗ Opened issue [#271](https://github.com/BijdorpStudio/kiban/issues/271) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
+4. ℹ️ Labeled issue [#270](https://github.com/BijdorpStudio/kiban/issues/270) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
+5. ❗ Opened issue [#270](https://github.com/BijdorpStudio/kiban/issues/270) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
+6. ℹ️ Labeled issue [#269](https://github.com/BijdorpStudio/kiban/issues/269) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
+7. ❗ Opened issue [#269](https://github.com/BijdorpStudio/kiban/issues/269) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
+8. ℹ️ Labeled issue [#268](https://github.com/BijdorpStudio/kiban/issues/268) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
 <!--END_SECTION:activity-->
 
 <sub>Sections above update themselves daily via GitHub Actions — the pattern from
