@@ -20,14 +20,14 @@ Android & Kotlin Multiplatform developer at [Bijdorp Studio](https://bijdorpstud
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#4](https://github.com/emartynov/Confetti/pull/4) in [emartynov/Confetti](https://github.com/emartynov/Confetti)
-2. 💪 Opened PR [#2222](https://github.com/joreilly/Confetti/pull/2222) in [joreilly/Confetti](https://github.com/joreilly/Confetti)
-3. 💪 Opened PR [#273](https://github.com/BijdorpStudio/kiban/pull/273) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
-4. 💪 Opened PR [#3](https://github.com/emartynov/Confetti/pull/3) in [emartynov/Confetti](https://github.com/emartynov/Confetti)
-5. 💪 Opened PR [#2](https://github.com/emartynov/Confetti/pull/2) in [emartynov/Confetti](https://github.com/emartynov/Confetti)
-6. 💪 Opened PR [#2221](https://github.com/joreilly/Confetti/pull/2221) in [joreilly/Confetti](https://github.com/joreilly/Confetti)
-7. 💪 Opened PR [#1](https://github.com/emartynov/Confetti/pull/1) in [emartynov/Confetti](https://github.com/emartynov/Confetti)
-8. ❗ Opened issue [#1368](https://github.com/aglose/apksim/issues/1368) in [aglose/apksim](https://github.com/aglose/apksim)
+1. 🔒 Closed issue [#262](https://github.com/BijdorpStudio/kiban/issues/262) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
+2. 🎉 Merged PR [#273](https://github.com/BijdorpStudio/kiban/pull/273) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
+3. ❌ Closed PR [#1](https://github.com/emartynov/Confetti/pull/1) in [emartynov/Confetti](https://github.com/emartynov/Confetti)
+4. 💪 Opened PR [#4](https://github.com/emartynov/Confetti/pull/4) in [emartynov/Confetti](https://github.com/emartynov/Confetti)
+5. 💪 Opened PR [#2222](https://github.com/joreilly/Confetti/pull/2222) in [joreilly/Confetti](https://github.com/joreilly/Confetti)
+6. 💪 Opened PR [#273](https://github.com/BijdorpStudio/kiban/pull/273) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
+7. 💪 Opened PR [#3](https://github.com/emartynov/Confetti/pull/3) in [emartynov/Confetti](https://github.com/emartynov/Confetti)
+8. 💪 Opened PR [#2](https://github.com/emartynov/Confetti/pull/2) in [emartynov/Confetti](https://github.com/emartynov/Confetti)
 <!--END_SECTION:activity-->
 
 <sub>Sections above update themselves daily via GitHub Actions — the pattern from
