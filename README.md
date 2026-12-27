@@ -20,14 +20,14 @@ Android & Kotlin Multiplatform developer at [Bijdorp Studio](https://bijdorpstud
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#262](https://github.com/BijdorpStudio/kiban/issues/262) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
-2. 🎉 Merged PR [#273](https://github.com/BijdorpStudio/kiban/pull/273) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
-3. ❌ Closed PR [#1](https://github.com/emartynov/Confetti/pull/1) in [emartynov/Confetti](https://github.com/emartynov/Confetti)
-4. 💪 Opened PR [#4](https://github.com/emartynov/Confetti/pull/4) in [emartynov/Confetti](https://github.com/emartynov/Confetti)
-5. 💪 Opened PR [#2222](https://github.com/joreilly/Confetti/pull/2222) in [joreilly/Confetti](https://github.com/joreilly/Confetti)
-6. 💪 Opened PR [#273](https://github.com/BijdorpStudio/kiban/pull/273) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
-7. 💪 Opened PR [#3](https://github.com/emartynov/Confetti/pull/3) in [emartynov/Confetti](https://github.com/emartynov/Confetti)
-8. 💪 Opened PR [#2](https://github.com/emartynov/Confetti/pull/2) in [emartynov/Confetti](https://github.com/emartynov/Confetti)
+1. 🎉 Merged PR [#282](https://github.com/BijdorpStudio/kiban/pull/282) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
+2. 💪 Opened PR [#282](https://github.com/BijdorpStudio/kiban/pull/282) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
+3. 🎉 Merged PR [#281](https://github.com/BijdorpStudio/kiban/pull/281) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
+4. 💪 Opened PR [#281](https://github.com/BijdorpStudio/kiban/pull/281) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
+5. 🎉 Merged PR [#280](https://github.com/BijdorpStudio/kiban/pull/280) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
+6. 🔒 Closed issue [#276](https://github.com/BijdorpStudio/kiban/issues/276) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
+7. 💪 Opened PR [#280](https://github.com/BijdorpStudio/kiban/pull/280) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
+8. 🔒 Closed issue [#275](https://github.com/BijdorpStudio/kiban/issues/275) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
 <!--END_SECTION:activity-->
 
 <sub>Sections above update themselves daily via GitHub Actions — the pattern from
