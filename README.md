@@ -20,14 +20,14 @@ Android & Kotlin Multiplatform developer at [Bijdorp Studio](https://bijdorpstud
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#2240](https://github.com/joreilly/Confetti/pull/2240) in [joreilly/Confetti](https://github.com/joreilly/Confetti)
-2. 💪 Opened PR [#2239](https://github.com/joreilly/Confetti/pull/2239) in [joreilly/Confetti](https://github.com/joreilly/Confetti)
-3. 💪 Opened PR [#2238](https://github.com/joreilly/Confetti/pull/2238) in [joreilly/Confetti](https://github.com/joreilly/Confetti)
-4. 🎉 Merged PR [#2221](https://github.com/joreilly/Confetti/pull/2221) in [joreilly/Confetti](https://github.com/joreilly/Confetti)
-5. 🎉 Merged PR [#2222](https://github.com/joreilly/Confetti/pull/2222) in [joreilly/Confetti](https://github.com/joreilly/Confetti)
-6. 🎉 Merged PR [#282](https://github.com/BijdorpStudio/kiban/pull/282) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
-7. 💪 Opened PR [#282](https://github.com/BijdorpStudio/kiban/pull/282) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
-8. 🎉 Merged PR [#281](https://github.com/BijdorpStudio/kiban/pull/281) in [BijdorpStudio/kiban](https://github.com/BijdorpStudio/kiban)
+1. 🎉 Merged PR [#2239](https://github.com/joreilly/Confetti/pull/2239) in [joreilly/Confetti](https://github.com/joreilly/Confetti)
+2. 🎉 Merged PR [#2238](https://github.com/joreilly/Confetti/pull/2238) in [joreilly/Confetti](https://github.com/joreilly/Confetti)
+3. ❗ Opened issue [#1628](https://github.com/aglose/apksim/issues/1628) in [aglose/apksim](https://github.com/aglose/apksim)
+4. ❗ Opened issue [#1627](https://github.com/aglose/apksim/issues/1627) in [aglose/apksim](https://github.com/aglose/apksim)
+5. 🗣 Commented on [#1367](https://github.com/aglose/apksim/issues/1367#issuecomment-8142677836) in [aglose/apksim](https://github.com/aglose/apksim)
+6. 💪 Opened PR [#2240](https://github.com/joreilly/Confetti/pull/2240) in [joreilly/Confetti](https://github.com/joreilly/Confetti)
+7. 💪 Opened PR [#2239](https://github.com/joreilly/Confetti/pull/2239) in [joreilly/Confetti](https://github.com/joreilly/Confetti)
+8. 💪 Opened PR [#2238](https://github.com/joreilly/Confetti/pull/2238) in [joreilly/Confetti](https://github.com/joreilly/Confetti)
 <!--END_SECTION:activity-->
 
 <sub>Sections above update themselves daily via GitHub Actions — the pattern from
